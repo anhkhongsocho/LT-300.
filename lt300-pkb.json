@@ -1,0 +1,601 @@
+{
+  "product_id": "LACILIO_LT300",
+  "schema_version": "2.0",
+  "last_updated": "2025-03-27",
+  "source": "autoshop.com.vn",
+  "language": "vi",
+
+  "identity": {
+    "full_name": "Máy Pha Trà Lacilio Teapresso LT-300",
+    "short_name": "LT-300",
+    "brand": "Lacilio",
+    "series": "Teapresso",
+    "category": "Máy pha trà tự động thương mại",
+    "distributor": "Autoshop – Vua Máy Pha Chế",
+    "brand_origin": "Việt Nam",
+    "manufactured_in": "Trung Quốc",
+    "url": "https://autoshop.com.vn/san-pham/lacilio-teapresso-lt-300/"
+  },
+
+  "columns": [
+
+    {
+      "id": "specs",
+      "label": "Thông số",
+      "color": "#c8cce0",
+      "background": "#3d4358",
+      "cards": [
+        {
+          "id": "hw",
+          "title": "PHẦN CỨNG & NGOẠI HÌNH",
+          "status": "Active",
+          "tags": ["Hardware", "Inox"],
+          "bullets": [
+            { "key": "Kích thước (D×R×C)", "value": "70 × 30.5 × 43.5 cm" },
+            { "key": "Trọng lượng", "value": "30 kg" },
+            { "key": "Chất liệu", "value": "Inox + nhựa cao cấp" },
+            { "key": "Màu sắc", "value": "Trắng" },
+            { "key": "Lắp đặt", "value": "Để bàn" },
+            { "key": "Xuất xứ thương hiệu", "value": "Việt Nam" },
+            { "key": "Nơi sản xuất", "value": "Trung Quốc" }
+          ]
+        },
+        {
+          "id": "power",
+          "title": "ĐIỆN & NĂNG LƯỢNG",
+          "status": "Active",
+          "tags": ["Power", "3kW"],
+          "bullets": [
+            { "key": "Công suất", "value": "3.000W" },
+            { "key": "Điện áp", "value": "220V – 240V" },
+            { "key": "Tần số", "value": "50Hz" },
+            { "key": "Màn hình", "value": "LED cảm ứng" },
+            { "key": "Cảm biến quá nhiệt", "value": "Có" },
+            { "key": "Đèn báo hiệu", "value": "Có" }
+          ]
+        },
+        {
+          "id": "perf",
+          "title": "HIỆU SUẤT VẬN HÀNH",
+          "status": "Active",
+          "tags": ["Performance", "300 ly"],
+          "bullets": [
+            { "key": "Năng suất / ngày", "value": "300 ly" },
+            { "key": "Nền trà hỗ trợ", "value": "9 loại" },
+            { "key": "Lưu công thức", "value": "9 slots" },
+            { "key": "Bulk brew / lần", "value": "10–20 ly" },
+            { "key": "Ổn định nhiệt", "value": "99%" },
+            { "key": "Điều khiển", "value": "1 chạm" },
+            { "key": "Bảo mật công thức", "value": "Mật khẩu máy" }
+          ]
+        },
+        {
+          "id": "service",
+          "title": "GIÁ & DỊCH VỤ HẬU MÃI",
+          "status": "Active",
+          "tags": ["Pricing", "12 tháng BH"],
+          "bullets": [
+            { "key": "Giá bán lẻ", "value": "32.800.000đ" },
+            { "key": "VAT", "value": "Đã bao gồm 10%" },
+            { "key": "Bảo hành", "value": "12 tháng chính hãng" },
+            { "key": "Hỗ trợ kỹ thuật", "value": "24/7" },
+            { "key": "Lắp đặt", "value": "Tận nơi toàn quốc" },
+            { "key": "Miễn phí lắp đặt", "value": "Nội thành HN, ĐN, HCM" },
+            { "key": "Hotline chung", "value": "0799 888 222" },
+            { "key": "Hotline KT Bắc", "value": "0825 888 111" },
+            { "key": "Hotline KT Trung", "value": "0763 557 488" },
+            { "key": "Hotline KT Nam", "value": "0938 989 080" }
+          ],
+          "gifts": [
+            { "name": "Khóa học Pha Chế Cơ Bản", "value_vnd": 1000000 },
+            { "name": "Khóa học Pha Chế Nâng Cao + Signature Drink", "value_vnd": 2000000 },
+            { "name": "Promix Academy – truy cập trọn bộ", "value_vnd": 3000000 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "tech",
+      "label": "Công nghệ",
+      "color": "#b89ee0",
+      "background": "#3a2e58",
+      "cards": [
+        {
+          "id": "teapresso",
+          "title": "TEAPRESSO™ — CHIẾT XUẤT ĐỘC QUYỀN",
+          "status": "Patent",
+          "tags": ["Độc quyền"],
+          "description": "Công nghệ chiết xuất độc quyền của Lacilio — kết hợp áp suất và nhiệt độ tối ưu đồng thời trong quá trình chiết xuất, tương tự nguyên lý espresso nhưng được tối ưu riêng cho trà.",
+          "benefits": [
+            "Giữ trọn hương thơm tự nhiên của lá trà",
+            "Giảm vị đắng chát không cần thiết",
+            "Tạo hậu vị thanh nhẹ, dễ chịu",
+            "Đậm đà hơn pha truyền thống"
+          ],
+          "content_sample": "Mỗi ly trà từ LT-300 được chiết xuất bằng công nghệ Teapresso™ — áp suất tối ưu, nhiệt độ chuẩn xác, cho ra cốt trà đậm đà nhưng không đắng, hậu vị thanh tự nhiên."
+        },
+        {
+          "id": "multiboiler",
+          "title": "MULTI BOILER — ỔN ĐỊNH NHIỆT 99%",
+          "status": "Active",
+          "tags": ["99% Nhiệt"],
+          "description": "Hệ thống 1 boiler chính + 1 boiler bù nhiệt, đảm bảo nhiệt độ không sụt kể cả pha liên tục trong giờ cao điểm.",
+          "config": {
+            "boiler_main": 1,
+            "boiler_backup": 1,
+            "temperature_stability_percent": 99,
+            "throat_heating": true
+          },
+          "benefits": [
+            "Không lo nhiệt sụt khi pha liên tục nhiều ly",
+            "Mỗi ly ra cùng nhiệt độ → cùng hương vị",
+            "Không cần chờ máy nóng lại giữa các lần pha",
+            "Đặc biệt hiệu quả trong giờ cao điểm"
+          ]
+        },
+        {
+          "id": "recipe",
+          "title": "RECIPE LOCK — BẢO MẬT CÔNG THỨC",
+          "status": "Active",
+          "tags": ["9 slots", "Password"],
+          "description": "Lưu và khóa công thức bằng mật khẩu máy, bảo vệ bí quyết của quán.",
+          "config": {
+            "max_recipes": 9,
+            "password_protected": true,
+            "auto_complete_notification": true
+          },
+          "adjustable_params": [
+            "Lượng nước",
+            "Nhiệt độ",
+            "Thời gian ngâm",
+            "Xung nhịp pha"
+          ],
+          "business_value": [
+            "Chỉnh 1 lần — trăm ly ra đúng vị",
+            "Nhân viên nghỉ không mang công thức đi được",
+            "Đồng nhất hương vị trên toàn chuỗi"
+          ]
+        },
+        {
+          "id": "batch",
+          "title": "BATCH BREW — CHIẾT LƯỢNG LỚN",
+          "status": "Active",
+          "tags": ["Rush Hour"],
+          "description": "Tay pha cỡ lớn — chiết 10–20 ly cốt trà cùng lúc thay vì pha từng ly một. Giải pháp cho giờ cao điểm.",
+          "config": {
+            "cups_per_batch_min": 10,
+            "cups_per_batch_max": 20
+          },
+          "scenario": "Quán đông khách 17h–19h? Chiết sẵn 2–3 mẻ cốt trà bulk trước giờ cao điểm. Khi có đơn → pha ngay, không chờ. Giải quyết bottleneck pha chế hiệu quả nhất."
+        }
+      ]
+    },
+
+    {
+      "id": "faq",
+      "label": "FAQ",
+      "color": "#7ab8e8",
+      "background": "#1e3a58",
+      "cards": [
+        {
+          "id": "faq1",
+          "title": "LT-300 VS LT-150",
+          "status": "Active",
+          "tags": ["So sánh"],
+          "question": "LT-300 khác LT-150 điểm gì quan trọng nhất?",
+          "answer": "LT-300 gấp đôi năng suất (300 vs 150 ly/ngày), có tay pha bulk 10–20 ly và Multi Boiler 1+1. LT-150 phù hợp quán nhỏ, LT-300 cho chuỗi và quán lớn.",
+          "comparison": {
+            "lt300_capacity": "300 ly/ngày",
+            "lt150_capacity": "150 ly/ngày",
+            "lt300_price": "32.800.000đ",
+            "lt150_price": "17.200.000đ",
+            "lt300_bulk_brew": true,
+            "lt150_bulk_brew": false,
+            "lt300_multi_boiler": true,
+            "lt150_multi_boiler": false,
+            "lt300_weight_kg": 30,
+            "lt150_weight_kg": 12.6
+          }
+        },
+        {
+          "id": "faq2",
+          "title": "CHÍNH SÁCH DEMO TẠI QUÁN",
+          "status": "Active",
+          "tags": ["Onboarding"],
+          "question": "Có thể demo tại quán trước khi mua không?",
+          "answer": "Có. Autoshop mang máy đến tận quán miễn phí — pha thử bằng nguyên liệu và công thức của quán, đánh giá trực tiếp trước khi quyết định.",
+          "demo_includes": [
+            "Pha thử bằng nguyên liệu và công thức của quán",
+            "Đánh giá độ phù hợp tại quầy bar thực tế",
+            "Tư vấn công thức và mô hình kinh doanh",
+            "Giải đáp toàn bộ thắc mắc trực tiếp"
+          ],
+          "contact": {
+            "hotline": "0799 888 222",
+            "email": "autoshop.trasua@gmail.com"
+          }
+        },
+        {
+          "id": "faq3",
+          "title": "ĐỘ DỄ SỬ DỤNG & VẬN HÀNH",
+          "status": "Active",
+          "tags": ["Operations"],
+          "question": "Nhân viên mới có tự dùng được không?",
+          "answer": "Có. Màn hình LED cảm ứng trực quan, 9 công thức cài sẵn, chỉ 1 chạm ra trà. Nhân viên mới học được trong khoảng 5 phút.",
+          "reasons": [
+            "9 công thức cài sẵn theo từng nền trà",
+            "Tự động báo hiệu khi hoàn thành quá trình pha",
+            "Playlist video hướng dẫn 5 tập trên website Autoshop",
+            "Đội KT hỗ trợ 24/7 qua hotline"
+          ]
+        },
+        {
+          "id": "faq4",
+          "title": "BẢO HÀNH & HỖ TRỢ KỸ THUẬT",
+          "status": "Active",
+          "tags": ["Aftercare"],
+          "question": "Chính sách bảo hành và hỗ trợ kỹ thuật?",
+          "answer": "12 tháng bảo hành chính hãng. Hỗ trợ kỹ thuật 24/7. Lắp đặt tận nơi toàn quốc — miễn phí nội thành HN/ĐN/HCM.",
+          "warranty": {
+            "months": 12,
+            "type": "Chính hãng",
+            "support_hours": "24/7",
+            "nationwide_install": true,
+            "free_install_cities": ["Hà Nội", "Đà Nẵng", "TP.HCM"]
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "howto",
+      "label": "How-To",
+      "color": "#d4956a",
+      "background": "#3a2a1e",
+      "cards": [
+        {
+          "id": "setup",
+          "title": "LẮP ĐẶT & KHỞI ĐỘNG LẦN ĐẦU",
+          "status": "Active",
+          "tags": ["Setup"],
+          "steps": [
+            "Mở hộp, kiểm tra máy và phụ kiện kèm theo",
+            "Đặt vị trí ổn định, kết nối điện 220V / 50Hz",
+            "Lắp ống nước theo hướng dẫn kỹ thuật Autoshop",
+            "Chạy flush 2–3 lần để làm sạch hệ thống",
+            "Cài đặt thông số công thức cho từng nền trà muốn pha",
+            "Pha thử, kiểm tra kết quả và điều chỉnh nếu cần"
+          ],
+          "video_guide": "https://autoshop.com.vn/san-pham/lacilio-teapresso-lt-300/"
+        },
+        {
+          "id": "custom-recipe",
+          "title": "TẠO & LƯU CÔNG THỨC RIÊNG",
+          "status": "Active",
+          "tags": ["Recipe", "Custom"],
+          "steps": [
+            "Vào màn hình Cài đặt công thức trên màn hình LED",
+            "Chọn slot trống (1–9)",
+            "Điều chỉnh: lượng nước / nhiệt độ / thời gian ngâm / xung nhịp",
+            "Pha thử → đánh giá → điều chỉnh đến khi đạt ý muốn",
+            "Lưu công thức và đặt mật khẩu bảo vệ"
+          ],
+          "note": "Ghi lại mật khẩu và lưu ở nơi an toàn. Quên mật khẩu → liên hệ KT Autoshop để reset."
+        },
+        {
+          "id": "clean",
+          "title": "VỆ SINH & BẢO DƯỠNG ĐỊNH KỲ",
+          "status": "Maintenance",
+          "tags": ["Daily"],
+          "schedule": {
+            "daily": [
+              "Súc họng pha sau mỗi ca làm việc",
+              "Lau mặt ngoài bằng khăn ẩm mềm",
+              "Kiểm tra đường ống nước không bị tắc"
+            ],
+            "weekly": [
+              "Tháo tay pha, ngâm và vệ sinh kỹ",
+              "Vệ sinh khay hứng và các bộ phận tháo rời"
+            ],
+            "periodic": [
+              "Xả boiler theo lịch bảo dưỡng Autoshop",
+              "Kiểm tra gioăng cao su họng pha",
+              "Liên hệ KT Autoshop bảo dưỡng tổng hợp"
+            ]
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "compare",
+      "label": "So sánh",
+      "color": "#6abf8a",
+      "background": "#1e3a2a",
+      "cards": [
+        {
+          "id": "vs-lt150",
+          "title": "LT-300 VS LT-150",
+          "status": "Active",
+          "tags": ["Same brand"],
+          "type": "in_series",
+          "table": [
+            { "attribute": "Năng suất / ngày", "lt300": "300 ly", "lt150": "150 ly", "winner": "lt300" },
+            { "attribute": "Giá bán", "lt300": "32.800.000đ", "lt150": "17.200.000đ", "winner": "lt150" },
+            { "attribute": "Bulk brew", "lt300": "Có (10–20 ly)", "lt150": "Không", "winner": "lt300" },
+            { "attribute": "Boiler", "lt300": "1 chính + 1 bù nhiệt", "lt150": "1 boiler", "winner": "lt300" },
+            { "attribute": "Trọng lượng", "lt300": "30 kg", "lt150": "12.6 kg", "winner": "lt150" },
+            { "attribute": "Phù hợp", "lt300": "Quán lớn, chuỗi", "lt150": "Quán nhỏ, mới mở", "winner": "neutral" }
+          ],
+          "advice": {
+            "choose_lt300_when": [
+              "Bán hơn 150 ly trà/ngày",
+              "Cần batch brew giờ cao điểm",
+              "Đang setup chuỗi nhiều chi nhánh",
+              "Muốn bảo mật công thức quán"
+            ],
+            "choose_lt150_when": [
+              "Quán nhỏ, mới mở, dưới 150 ly/ngày",
+              "Ngân sách dưới 20 triệu",
+              "Không cần batch brew"
+            ]
+          }
+        },
+        {
+          "id": "vs-unibar",
+          "title": "LT-300 VS UNIBAR HI-TECH",
+          "status": "Active",
+          "tags": ["Competitor"],
+          "type": "competitor",
+          "table": [
+            { "attribute": "Năng suất / ngày", "lt300": "300 ly", "competitor": "~200 ly", "winner": "lt300" },
+            { "attribute": "Bulk brew", "lt300": "Có (10–20 ly)", "competitor": "Không", "winner": "lt300" },
+            { "attribute": "Bảo mật công thức", "lt300": "Có (mật khẩu)", "competitor": "Không", "winner": "lt300" },
+            { "attribute": "Ổn định nhiệt", "lt300": "99%", "competitor": "Không công bố", "winner": "lt300" },
+            { "attribute": "Xuất xứ thương hiệu", "lt300": "Việt Nam", "competitor": "Việt Nam", "winner": "neutral" }
+          ],
+          "summary": "LT-300 vượt trội về năng suất và tính năng batch brew. Unibar có lợi thế giá thấp hơn, phù hợp quán vừa. LT-300 là lựa chọn tốt hơn cho quán có lượng trà lớn."
+        },
+        {
+          "id": "when-lt300",
+          "title": "KHI NÀO CHỌN LT-300?",
+          "status": "Active",
+          "tags": ["Decision Guide"],
+          "type": "decision",
+          "choose_when": [
+            "Bán hơn 150 ly trà/ngày hoặc dự kiến tăng trưởng nhanh",
+            "Cần xử lý batch brew 10–20 ly trong giờ cao điểm",
+            "Đang vận hành hoặc chuẩn bị mở chuỗi nhiều chi nhánh",
+            "Muốn bảo mật công thức không để nhân viên copy",
+            "Ngân sách trên 30 triệu, ưu tiên đầu tư chuyên nghiệp dài hạn"
+          ],
+          "choose_alternative_when": [
+            "Quán nhỏ, mới mở, dưới 150 ly/ngày → Chọn LT-150",
+            "Ngân sách dưới 20 triệu → Chọn LT-150",
+            "Không cần batch brew → Chọn LT-150 hoặc Unibar"
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "img-product",
+      "label": "Ảnh sản phẩm",
+      "color": "#c8a8f0",
+      "background": "#2a1e40",
+      "cards": [
+        {
+          "id": "img-sp-01",
+          "title": "ẢNH CHÍNH — TOÀN MÁY LT-300",
+          "status": "Active",
+          "type": "product",
+          "tags": ["Hero shot"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/05/lt300.png",
+          "format": "PNG",
+          "dimensions": null,
+          "usage": ["Listing sản phẩm", "Catalogue", "Tài liệu bán hàng", "Website product page"],
+          "notes": "Ảnh hero shot chính thức. Background trắng. Dùng làm ảnh đại diện sản phẩm."
+        },
+        {
+          "id": "img-sp-02",
+          "title": "ẢNH CÔNG NGHỆ MULTI BOILER",
+          "status": "Active",
+          "type": "product",
+          "tags": ["Tech visual"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/05/3.png",
+          "format": "PNG",
+          "dimensions": null,
+          "usage": ["Content giải thích tính năng", "FAQ kỹ thuật", "Slide trình bày"],
+          "notes": "Infographic minh họa hệ thống ổn nhiệt. Hiệu quả khi giải thích tại sao nhiệt độ ổn 99%."
+        },
+        {
+          "id": "img-sp-03",
+          "title": "ẢNH 1 CHẠM — PHA 9 VỊ TRÀ",
+          "status": "Active",
+          "type": "product",
+          "tags": ["Feature visual"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/05/1-1.png",
+          "format": "PNG",
+          "dimensions": null,
+          "usage": ["Content tính năng", "Facebook post", "TikTok thumbnail"],
+          "notes": "Ảnh minh họa tính năng 1 nút bấm pha 9 loại trà. Phù hợp content so sánh với pha thủ công."
+        },
+        {
+          "id": "img-sp-04",
+          "title": "ẢNH GHI NHỚ CÔNG THỨC TRÀ",
+          "status": "Active",
+          "type": "product",
+          "tags": ["Square 1:1"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/05/11111-1400x1400.png",
+          "format": "PNG",
+          "dimensions": "1400x1400",
+          "usage": ["Instagram post", "Content tính năng Recipe Lock"],
+          "notes": "Ảnh vuông 1:1. Hiển thị giao diện lưu công thức. Phù hợp Instagram feed và story."
+        },
+        {
+          "id": "img-sp-05",
+          "title": "ẢNH TAY PHA LỚN — BATCH BREW",
+          "status": "Active",
+          "type": "product",
+          "tags": ["Batch brew"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/05/IMG_5169.jpg",
+          "format": "JPG",
+          "dimensions": null,
+          "usage": ["Content Batch Brew", "Giải thích tính năng chiết lượng lớn"],
+          "notes": "Ảnh thực tế tay pha cỡ lớn — điểm khác biệt độc đáo của LT-300 so với LT-150 và đối thủ."
+        }
+      ]
+    },
+
+    {
+      "id": "img-marketing",
+      "label": "Ảnh Marketing",
+      "color": "#e8a840",
+      "background": "#2e1e08",
+      "cards": [
+        {
+          "id": "img-mkt-01",
+          "title": "BANNER LANDING PAGE — 1400×788",
+          "status": "Active",
+          "type": "marketing",
+          "tags": ["16:9", "Web · Ads"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/05/BannerWeb-Ladingpage-LT300-3-4-1400x788.png",
+          "format": "PNG",
+          "dimensions": "1400x788",
+          "aspect_ratio": "16:9",
+          "usage": ["Website header", "Facebook ads", "Landing page", "Email marketing"],
+          "notes": "Banner chính thức tỉ lệ 16:9. Kích thước tối ưu cho Facebook và website. Có copy bán hàng chuyên nghiệp."
+        },
+        {
+          "id": "img-mkt-02",
+          "title": "BANNER NGANG — 1536×720",
+          "status": "Active",
+          "type": "marketing",
+          "tags": ["Social", "Cover"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/05/11111111-2-1536x720.png",
+          "format": "PNG",
+          "dimensions": "1536x720",
+          "aspect_ratio": "~16:7.5",
+          "usage": ["Facebook cover", "YouTube banner", "Slide deck", "Digital signage"],
+          "notes": "Banner landscape rộng. Phù hợp màn hình lớn, cover mạng xã hội, slide trình bày."
+        },
+        {
+          "id": "img-mkt-03",
+          "title": "SLOT TRỐNG — ẢNH MKT #3",
+          "status": "Pending",
+          "type": "marketing",
+          "tags": ["Pending"],
+          "url": null,
+          "format": null,
+          "dimensions": null,
+          "usage": ["Poster quảng cáo", "Ảnh sự kiện", "Ảnh khách hàng review"],
+          "notes": "Slot chờ ảnh. Paste URL vào trường url khi đã upload lên host."
+        }
+      ]
+    },
+
+    {
+      "id": "img-operation",
+      "label": "Ảnh Vận hành",
+      "color": "#60b8e8",
+      "background": "#0e2030",
+      "cards": [
+        {
+          "id": "img-vh-01",
+          "title": "ẢNH HƯỚNG DẪN SỬ DỤNG",
+          "status": "Active",
+          "type": "operation",
+          "tags": ["Tutorial"],
+          "url": "https://autoshop.com.vn/wp-content/uploads/2025/06/a5-scaled.jpg",
+          "format": "JPG",
+          "dimensions": null,
+          "usage": ["Tài liệu training", "Manual sử dụng", "Video tutorial thumbnail"],
+          "notes": "Thumbnail chính thức từ playlist video hướng dẫn 5 tập của Autoshop. Dùng cho tài liệu đào tạo nội bộ.",
+          "video_playlist": "https://autoshop.com.vn/san-pham/lacilio-teapresso-lt-300/"
+        },
+        {
+          "id": "img-vh-02",
+          "title": "SLOT TRỐNG — ẢNH VẬN HÀNH #2",
+          "status": "Pending",
+          "type": "operation",
+          "tags": ["Pending"],
+          "url": null,
+          "format": null,
+          "dimensions": null,
+          "usage": ["Nhân viên pha trà với LT-300", "Máy tại quầy bar thực tế", "Ảnh vệ sinh máy"],
+          "notes": "Slot chờ ảnh. Paste URL vào trường url khi đã upload lên host."
+        }
+      ]
+    }
+
+  ],
+
+  "target_customers": [
+    "Quán trà sữa muốn chuẩn hóa chất lượng, giảm phụ thuộc tay pha",
+    "Quán cà phê muốn mở rộng menu sang trà để tăng doanh thu",
+    "Chuỗi F&B cần đồng nhất hương vị trên nhiều chi nhánh",
+    "Mô hình F&B quy mô lớn trên 150 ly trà/ngày",
+    "Chủ quán setup mới muốn chọn thiết bị trà chuyên nghiệp từ đầu"
+  ],
+
+  "pain_points_solved": [
+    {
+      "pain": "Nhân viên pha không đều tay, chất lượng mỗi ly mỗi khác",
+      "solution": "Lưu công thức cố định, 1 chạm ra chuẩn vị mỗi lần"
+    },
+    {
+      "pain": "Giờ cao điểm không kịp pha, khách chờ lâu",
+      "solution": "Tay pha lớn xử lý 10–20 ly cùng lúc"
+    },
+    {
+      "pain": "Nhiệt độ không ổn định, trà nhạt hoặc quá đắng",
+      "solution": "Multi Boiler duy trì nhiệt 99% liên tục"
+    },
+    {
+      "pain": "Nhân viên nghỉ mang theo công thức quán",
+      "solution": "Bảo mật công thức bằng mật khẩu máy"
+    },
+    {
+      "pain": "Trà đắng, không đậm đà như kỳ vọng",
+      "solution": "Teapresso™ chiết xuất áp suất tối ưu — giảm đắng, giữ hương"
+    },
+    {
+      "pain": "Muốn bán thêm trà nhưng nhân viên không biết pha",
+      "solution": "9 nền trà cài sẵn, nhân viên mới dùng được trong vài phút"
+    }
+  ],
+
+  "distributor": {
+    "name": "Autoshop – Vua Máy Pha Chế",
+    "legal_name": "Công ty TNHH Thương mại ATS Việt Nam",
+    "website": "https://autoshop.com.vn",
+    "email": "autoshop.trasua@gmail.com",
+    "social": {
+      "facebook": "https://www.facebook.com/autoshop.com.vn",
+      "youtube": "https://www.youtube.com/@AUTOSHOPVuaMayPhaChe",
+      "tiktok": "https://www.tiktok.com/@vuamayphache"
+    },
+    "showrooms": [
+      { "region": "Miền Bắc", "address": "LK8-A, TT01, Khu Him Lam, Hà Đông, Hà Nội" },
+      { "region": "Miền Trung", "address": "107-109 Hồ Tùng Mậu, Hòa Khánh, Đà Nẵng" },
+      { "region": "Miền Nam", "address": "236 Nguyễn Xí, Bình Lợi Trung, TP.HCM" }
+    ]
+  },
+
+  "ai_usage_guide": {
+    "description": "File JSON chuẩn hóa để AI đọc và generate content marketing, tư vấn khách hàng về LT-300.",
+    "how_to_use": "Upload file lên host → AI call URL → đọc toàn bộ data sản phẩm, ảnh, so sánh và FAQ.",
+    "image_urls_field": "Tất cả URL ảnh nằm trong columns[id=img-*].cards[].url — AI đọc trực tiếp từ đường dẫn.",
+    "pending_slots": "Các card có url=null là slot chờ ảnh — paste URL vào sau khi upload lên host.",
+    "sample_prompts": [
+      "Viết bài Facebook quảng cáo LT-300 cho chủ quán trà sữa",
+      "Tạo script TikTok 60 giây giới thiệu LT-300",
+      "Soạn FAQ tư vấn khách hỏi về LT-300",
+      "So sánh LT-300 và LT-150 để tư vấn khách phân vân ngân sách",
+      "Viết email chăm sóc khách sau khi mua LT-300",
+      "Tạo nội dung training nhân viên sử dụng LT-300",
+      "Khi nào nên tư vấn khách mua LT-300 thay vì LT-150?"
+    ]
+  }
+}
